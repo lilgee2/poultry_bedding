@@ -1,0 +1,23 @@
+# ML Pipeline Requirements
+# Poultry Bedding Condition Classifier
+# Python 3.10+ compatible; pinned for reproducible training & TFLite export
+
+# Core numerical & scientific libraries
+numpy==1.26.4
+scipy==1.13.1
+
+# Computer Vision & Image Processing
+pillow==10.3.0
+opencv-python-headless==4.9.0.86
+scikit-image==0.23.2
+
+# Classical ML & Metrics
+scikit-learn==1.5.0
+joblib==1.4.2
+
+# Deep Learning & TFLite Export
+tensorflow==2.16.1
+
+# Visualization & Progress
+matplotlib==3.8.4
+tqdm==4.66.4

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_surface"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bedding Management Tips"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <ImageButton
+            android:id="@+id/btnCloseTips"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Close"
+            android:src="@android:drawable/ic_menu_close_clear_cancel"
+            app:tint="@color/text_secondary" />
+    </LinearLayout>
+
+    <!-- Photo Guideline Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardBackgroundColor="@color/status_damp_band"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/status_damp"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="12dp">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Tip"
+                android:src="@android:drawable/ic_dialog_info"
+                app:tint="@color/status_damp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="Hold phone 30–50 cm above bedding, avoid harsh glare."
+                android:textColor="@color/text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Key Management Practices -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:lineSpacingExtra="6dp"
+        android:text="• Turn Litter Daily: Regular turning aerates the material, breaks up cap layers, and facilitates moisture evaporation.\n\n• Inspect Drinkers: Check nipple drinkers and cup lines daily for pinhole leaks, pressure anomalies, or blockages.\n\n• Remove Caked Patches: Immediately shovel out slick or saturated manure cakes to prevent footpad dermatitis and hock burns.\n\n• Top Up with Dry Shavings: Add fresh kiln-dried pine shavings or chopped straw over damp patches to maintain absorbent depth (> 7 cm).\n\n• Regulate Ventilation: Maintain minimum ventilation rates to remove exhaled moisture while keeping barn humidity between 50% and 70%."
+        android:textColor="@color/text_primary"
+        android:textSize="13.5sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDismissTips"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/forest_green_dark"
+        android:text="Got It"
+        android:textColor="@color/header_cream"
+        app:cornerRadius="10dp" />
+
+</LinearLayout>
+

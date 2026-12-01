@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Active Nav background highlight -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/forest_green_active" />
+        </shape>
+    </item>
+    <!-- Left Indicator Bar (4dp wide, #E5D8B8) -->
+    <item android:gravity="left">
+        <shape android:shape="rectangle">
+            <size android:width="@dimen/nav_indicator_width" />
+            <solid android:color="@color/nav_active_indicator" />
+        </shape>
+    </item>
+</layer-list>
+

@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Poultry Bedding Classifier</string>
+    <string name="app_subtitle">Offline Bedding Condition Analyzer</string>
+
+    <!-- Capture Flow & Tips -->
+    <string name="capture_tip">Hold phone 30–50 cm above bedding, avoid harsh glare.</string>
+    <string name="btn_take_photo">Take Photo</string>
+    <string name="btn_select_gallery">Select from Gallery</string>
+    <string name="btn_capture">Capture</string>
+    <string name="btn_scan_another">Scan Another Sample</string>
+    <string name="analyzing_bedding">Analyzing bedding condition…</string>
+
+    <!-- Results Display -->
+    <string name="results_title">Condition Assessment</string>
+    <string name="advice_header">Actionable Management Advice</string>
+    <string name="confidence_fmt">Confidence: %1$.1f%%</string>
+    <string name="latency_fmt">Inference: %1$d ms (Offline)</string>
+
+    <!-- Advice Mapping (GEMINI.md) -->
+    <string name="advice_good">Condition is good. Maintain current ventilation and monitoring.</string>
+    <string name="advice_damp">Bedding is damp. Turn the litter, check drinkers for leaks, and top up with dry material.</string>
+    <string name="advice_wet">Bedding is wet/caked. Remove wet patches and replace bedding immediately to prevent footpad dermatitis.</string>
+
+    <string name="class_good">GOOD</string>
+    <string name="class_damp">DAMP</string>
+    <string name="class_wet">WET / CAKED</string>
+
+    <!-- Alerts and Diagnostics -->
+    <string name="error_model_missing">TFLite model not found in assets. Please build/sync bedding_classifier.tflite from ml-pipeline.</string>
+    <string name="permission_camera_denied">Camera permission is required to analyze poultry bedding live.</string>
+</resources>

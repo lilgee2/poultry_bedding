@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_surface"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Settings &amp; Model Information"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:lineSpacingExtra="5dp"
+        android:text="• Application: Poultry Bedding Monitor v1.0.0\n• Model: MobileNetV2 (Transfer Learning)\n• Quantization: Float16 Post-Training\n• Input Dimensions: 224 x 224 x 3\n• Pixel Normalization: [-1.0, 1.0]\n• Deployment: 100% On-Device Offline (Zero Cloud/Internet APIs)\n• Target Classes: good, damp, wet"
+        android:textColor="@color/text_primary"
+        android:textSize="13.5sp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDismissSettings"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="22dp"
+        android:backgroundTint="@color/forest_green_dark"
+        android:text="Done"
+        android:textColor="@color/header_cream"
+        app:cornerRadius="10dp" />
+</LinearLayout>
+

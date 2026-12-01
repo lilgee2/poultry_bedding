@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Strict 4dp Spacing Scale -->
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_top">16dp</dimen>
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="section_spacing">24dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="panel_corner_radius">20dp</dimen>
+    <dimen name="control_corner_radius">8dp</dimen>
+    <dimen name="metric_card_padding">16dp</dimen>
+
+    <!-- Bottom Navigation Bar -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="fab_camera_size">56dp</dimen>
+
+    <!-- Quick Action Icons -->
+    <dimen name="action_circle_size">48dp</dimen>
+    <dimen name="action_icon_size">20dp</dimen>
+
+    <!-- Typography (Unified Scale) -->
+    <dimen name="title_greeting_size">20sp</dimen>
+    <dimen name="subtitle_greeting_size">13sp</dimen>
+    <dimen name="metric_title_size">12sp</dimen>
+    <dimen name="metric_value_size">24sp</dimen>
+    <dimen name="action_label_size">12sp</dimen>
+    <dimen name="advice_text_size">14sp</dimen>
+
+    <!-- Backward compatibility (4dp aligned) -->
+    <dimen name="sidebar_width">72dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+    <dimen name="header_height">56dp</dimen>
+    <dimen name="btn_min_height">44dp</dimen>
+    <dimen name="btn_spacing">8dp</dimen>
+    <dimen name="nav_indicator_width">4dp</dimen>
+    <dimen name="dashboard_corner_radius">20dp</dimen>
+    <dimen name="header_title_size">16sp</dimen>
+    <dimen name="card_heading_size">16sp</dimen>
+    <dimen name="status_headline_size">16sp</dimen>
+    <dimen name="status_advice_size">14sp</dimen>
+    <dimen name="status_advice_line_height">20sp</dimen>
+    <dimen name="latest_scan_conf_size">16sp</dimen>
+    <dimen name="latest_scan_time_size">12sp</dimen>
+    <dimen name="sidebar_label_size">12sp</dimen>
+    <dimen name="action_btn_text_size">12sp</dimen>
+    <dimen name="axis_label_size">12sp</dimen>
+</resources>

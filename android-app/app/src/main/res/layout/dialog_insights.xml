@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/card_surface"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Flock Bedding Insights"
+        android:textColor="@color/text_primary"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Distribution across all past scans"
+        android:textColor="@color/text_secondary"
+        android:textSize="13sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:orientation="vertical">
+
+        <!-- Good row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="6dp">
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="Good:"
+                android:textColor="@color/status_good"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvInsightGood"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="71% (5 of 7 scans)"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <!-- Damp row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="6dp">
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="Damp:"
+                android:textColor="@color/status_damp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvInsightDamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="29% (2 of 7 scans)"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+
+        <!-- Wet row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="6dp">
+
+            <TextView
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="Wet:"
+                android:textColor="@color/status_wet"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvInsightWet"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0% (0 scans)"
+                android:textColor="@color/text_primary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnDismissInsights"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:backgroundTint="@color/forest_green_dark"
+        android:text="Close"
+        android:textColor="@color/header_cream"
+        app:cornerRadius="10dp" />
+</LinearLayout>
+

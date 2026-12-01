@@ -1,0 +1,24 @@
+<resources>
+    <style name="Theme.PoultryBeddingClassifier" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Warm Field Instrument Brand Colors -->
+        <item name="colorPrimary">@color/brand_orange</item>
+        <item name="colorPrimaryVariant">@color/primary_orange_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/status_good</item>
+        <item name="colorSecondaryVariant">@color/brand_orange</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Surface and Background -->
+        <item name="android:colorBackground">@color/bg_app</item>
+        <item name="colorSurface">@color/card_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Quiet Light System Chrome -->
+        <item name="android:statusBarColor">@color/bg_app</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bottom_nav_bg</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

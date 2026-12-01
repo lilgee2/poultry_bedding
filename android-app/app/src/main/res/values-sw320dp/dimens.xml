@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compact Phones (< 360dp, 4dp aligned) -->
+    <dimen name="screen_padding_horizontal">16dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_spacing">12dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="card_elevation">0dp</dimen>
+    <dimen name="header_height">56dp</dimen>
+    <dimen name="btn_min_height">40dp</dimen>
+    <dimen name="btn_spacing">8dp</dimen>
+    <dimen name="nav_indicator_width">4dp</dimen>
+    <dimen name="dashboard_corner_radius">20dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="header_title_size">16sp</dimen>
+    <dimen name="card_heading_size">16sp</dimen>
+    <dimen name="status_headline_size">15sp</dimen>
+    <dimen name="status_advice_size">13sp</dimen>
+    <dimen name="status_advice_line_height">18sp</dimen>
+    <dimen name="latest_scan_conf_size">14sp</dimen>
+    <dimen name="latest_scan_time_size">12sp</dimen>
+    <dimen name="sidebar_label_size">12sp</dimen>
+    <dimen name="action_btn_text_size">12sp</dimen>
+    <dimen name="axis_label_size">11sp</dimen>
+</resources>
